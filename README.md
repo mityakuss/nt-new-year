@@ -7,9 +7,9 @@
 Новогоднее оформление для XenForo 2.3: снегопад, сугробы на блоках, шапка на логотипе и отсчёт до Нового года.
 
 [![XenForo](https://img.shields.io/badge/XenForo-2.3%2B-2577b1?style=flat-square)](https://xenforo.com)
-[![Версия](https://img.shields.io/github/v/release/mityakuss-pixel/nt-new-year?style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2577b1)](https://github.com/mityakuss-pixel/nt-new-year/releases/latest)
-[![Скачивания](https://img.shields.io/github/downloads/mityakuss-pixel/nt-new-year/total?style=flat-square&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=2577b1)](https://github.com/mityakuss-pixel/nt-new-year/releases)
-[![Лицензия](https://img.shields.io/github/license/mityakuss-pixel/nt-new-year?style=flat-square&label=%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&color=2577b1)](LICENSE)
+[![Версия](https://img.shields.io/github/v/release/mityakuss/nt-new-year?style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2577b1)](https://github.com/mityakuss/nt-new-year/releases/latest)
+[![Скачивания](https://img.shields.io/github/downloads/mityakuss/nt-new-year/total?style=flat-square&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&color=2577b1)](https://github.com/mityakuss/nt-new-year/releases)
+[![Лицензия](https://img.shields.io/github/license/mityakuss/nt-new-year?style=flat-square&label=%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F&color=2577b1)](LICENSE)
 
 **Русский** · [English](README.en.md)
 
@@ -29,7 +29,7 @@ XenForo 2.3.0 или новее.
 
 ## Установка
 
-1. Скачайте `NT-NewYear-1.0.4.zip` со [страницы релизов](https://github.com/mityakuss-pixel/nt-new-year/releases/latest).
+1. Скачайте `NT-NewYear-1.0.4.zip` со [страницы релизов](https://github.com/mityakuss/nt-new-year/releases/latest).
 2. В панели управления откройте «Плагины → Установить/обновить из архива» и выберите архив.
 
 Перевод на русский лежит в `language-Russian-(RU)-NT-NewYear.zip`. Распакуйте его и импортируйте файл в «Внешний вид → Языки → Импортировать язык» поверх вашего русского языка.

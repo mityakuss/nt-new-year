@@ -7,9 +7,9 @@
 New Year decorations for XenForo 2.3: snowfall, snow on blocks, a hat on the logo and a countdown to the New Year.
 
 [![XenForo](https://img.shields.io/badge/XenForo-2.3%2B-2577b1?style=flat-square)](https://xenforo.com)
-[![Release](https://img.shields.io/github/v/release/mityakuss-pixel/nt-new-year?style=flat-square&label=Release&color=2577b1)](https://github.com/mityakuss-pixel/nt-new-year/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/mityakuss-pixel/nt-new-year/total?style=flat-square&label=Downloads&color=2577b1)](https://github.com/mityakuss-pixel/nt-new-year/releases)
-[![License](https://img.shields.io/github/license/mityakuss-pixel/nt-new-year?style=flat-square&label=License&color=2577b1)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/mityakuss/nt-new-year?style=flat-square&label=Release&color=2577b1)](https://github.com/mityakuss/nt-new-year/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mityakuss/nt-new-year/total?style=flat-square&label=Downloads&color=2577b1)](https://github.com/mityakuss/nt-new-year/releases)
+[![License](https://img.shields.io/github/license/mityakuss/nt-new-year?style=flat-square&label=License&color=2577b1)](LICENSE)
 
 [Русский](README.md) · **English**
 
@@ -29,7 +29,7 @@ XenForo 2.3.0 or later.
 
 ## Installation
 
-1. Download `NT-NewYear-1.0.4.zip` from the [releases page](https://github.com/mityakuss-pixel/nt-new-year/releases/latest).
+1. Download `NT-NewYear-1.0.4.zip` from the [releases page](https://github.com/mityakuss/nt-new-year/releases/latest).
 2. In the admin control panel open **Add-ons → Install/upgrade from archive** and choose the archive.
 
 A Russian translation is available as `language-Russian-(RU)-NT-NewYear.zip`. Unpack it and import the file via **Appearance → Languages → Import language** over your Russian language.
